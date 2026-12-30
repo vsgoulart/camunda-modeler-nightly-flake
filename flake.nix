@@ -6,15 +6,15 @@
   outputs =
     { nixpkgs, ... }:
     let
-      version = "5.55.0-nightly.2026-12-28";
+      version = "5.55.0-nightly.2026-12-29";
       sources = {
         x86_64-linux = {
           url = "https://downloads.camunda.cloud/release/camunda-modeler/nightly/camunda-modeler-nightly-linux-x64.tar.gz";
-          hash = "sha256-zcByehuoefC58jOwsO96Xzc2uYYzBglXlEpGt6j+egQ=";
+          hash = "sha256-cg+WUCGcDulYz0SGIuYo3/hpSUYzxjNbBWwkxNb88kE=";
         };
         aarch64-darwin = {
           url = "https://downloads.camunda.cloud/release/camunda-modeler/nightly/camunda-modeler-nightly-mac-arm64.dmg";
-          hash = "sha256-oXKD7knfa+loBAs3yQzTn83HWrLhHQRqBFdb2JFStMU=";
+          hash = "sha256-08xDtYNte6CR6xZMDk5rMl60b1Pos6drGzc3myDJKfA=";
         };
       };
       forAllSystems = nixpkgs.lib.genAttrs (builtins.attrNames sources);
